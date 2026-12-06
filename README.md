@@ -10,3 +10,8 @@
 - [PowerPoint presentation support](Sound_processing_and_FFT_course.pptx)
 - [Practical PDF](Capteurs_TP2.pdf)
 
+## Course 3: Accelrometers
+
+- [PowerPoint presentation support](Accelerometers_and_gyroscopes_course.pptx)
+- [Practical PDF](Capteurs_TP3.pdf)
+
